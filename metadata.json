@@ -1,5 +1,5 @@
 {
-  "name": "SCIP — Smart Community Intelligence Platform",
+  "name": "SCIP",
   "description": "AI-assisted community intelligence platform connecting citizen reports, detecting spatio-temporal hazard clusters, and delivering decision support with Responsible AI governance.",
   "requestFramePermissions": [],
   "majorCapabilities": [
